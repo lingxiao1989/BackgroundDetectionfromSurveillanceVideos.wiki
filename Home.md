@@ -6,4 +6,4 @@ Team members: Xiao Ling, Yongning Wu
 
 In this Step 1, we are trying to build a robust robot that could recognize the background (related unmoved scene) of a video. In this step We are assuming the camera to be static. There are many possible method to achieve this goal, by far we are trying to make a pixel-by-pixel classifier to calculate the possibility of each pixel for being a background. 
 
-*BackgroundDetectionfromSurveillanceVideos/VideoData/Surveillance Feed - Parking Lot.mp4
+[GitHub](BackgroundDetectionfromSurveillanceVideos/VideoData/Surveillance Feed - Parking Lot.mp4)
