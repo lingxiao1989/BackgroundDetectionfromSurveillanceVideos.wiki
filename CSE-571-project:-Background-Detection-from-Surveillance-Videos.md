@@ -16,4 +16,7 @@ In the step 2, we used a Haar cascade vehicle classifier to mark out the vehicle
 #  
 In the step 3, we summarized the result and annotated the backgrounds & foregrounds from the original videos.
 
+
 ## Project result
+From the step 1,
+![](https://drive.google.com/open?id=0B7cTIA5_EE3zSzk4RTB0VER1bWM)
