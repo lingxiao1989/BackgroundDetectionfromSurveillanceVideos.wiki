@@ -19,4 +19,4 @@ In the step 3, we summarized the result and annotated the backgrounds & foregrou
 
 ## Project result
 From the step 1,
-![](BackgroundDetectionfromSurveillanceVideos/Wiki/New Bitmap Image (2).bmp)
+![](https://github.com/lingxiao1989/BackgroundDetectionfromSurveillanceVideos/blob/master/Wiki/New Bitmap Image (2).bmp)
