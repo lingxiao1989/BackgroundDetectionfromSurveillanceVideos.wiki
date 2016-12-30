@@ -15,3 +15,5 @@ In the step 2, we used a Haar cascade vehicle classifier to mark out the vehicle
 (http://docs.opencv.org/trunk/d7/d8b/tutorial_py_face_detection.html)
 #  
 In the step 3, we summarized the result and annotated the backgrounds & foregrounds from the original videos.
+
+## Project result
