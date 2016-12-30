@@ -18,5 +18,13 @@ In the step 3, we summarized the result and annotated the backgrounds & foregrou
 
 
 ## Project result
-From the step 1,
+From the step 1, we used the EM method to generate the background. Each iteration makes the background more clear. 
 ![](https://github.com/lingxiao1989/BackgroundDetectionfromSurveillanceVideos/blob/master/Wiki/New Bitmap Image (2).bmp)
+
+#
+From the step 2, we included the prior knowledge of vehicle regions. 
+![](https://github.com/lingxiao1989/BackgroundDetectionfromSurveillanceVideos/blob/master/Wiki/New Bitmap Image (3).bmp)
+
+#
+From the step 3, we receive the foregrounds.
+![](https://github.com/lingxiao1989/BackgroundDetectionfromSurveillanceVideos/blob/master/Wiki/New Bitmap Image (4).bmp)
