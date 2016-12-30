@@ -28,3 +28,6 @@ From the step 2, we included the prior knowledge of vehicle regions.
 #
 From the step 3, we receive the foregrounds.
 ![](https://github.com/lingxiao1989/BackgroundDetectionfromSurveillanceVideos/blob/master/Wiki/New Bitmap Image (4).bmp)
+
+[Link to the result video]
+(https://drive.google.com/open?id=0B7cTIA5_EE3zMHZVTW1XbTFoanc)
