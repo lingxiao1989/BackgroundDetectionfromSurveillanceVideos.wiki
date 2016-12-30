@@ -1,4 +1,4 @@
-#
+
 Team members: Xiao Ling, Yongning Wu
 
 ## Project description
