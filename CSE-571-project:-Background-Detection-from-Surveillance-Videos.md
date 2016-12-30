@@ -19,4 +19,4 @@ In the step 3, we summarized the result and annotated the backgrounds & foregrou
 
 ## Project result
 From the step 1,
-![](https://drive.google.com/open?id=0B7cTIA5_EE3zSzk4RTB0VER1bWM)
+![](BackgroundDetectionfromSurveillanceVideos/Wiki/New Bitmap Image (2).bmp)
